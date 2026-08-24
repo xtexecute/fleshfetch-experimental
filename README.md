@@ -1,6 +1,11 @@
-# ------------ FLESHFETCH ------------ 
-# ----------- **EXPERIMENTAL** -----------
+# Fleshfetch Experimental Has Moved
 
-Experimental releases of Fleshfetch. Not on the AUR, release-only. Possibly very buggy and incomplete. Write bugs in Issues.
+Experimental Fleshfetch development now lives on the
+[`experimental`](https://github.com/xtexecute/fleshfetch/tree/experimental)
+branch of the main repository.
 
-Main Fleshfetch repo: https://github.com/xtexecute/fleshfetch
+- Experimental code: https://github.com/xtexecute/fleshfetch/tree/experimental
+- Experimental releases: https://github.com/xtexecute/fleshfetch/releases
+- Experimental bug reports: https://github.com/xtexecute/fleshfetch/issues/new?template=experimental_bug.yml
+
+This repository is kept as a read-only archive for old releases and links.
